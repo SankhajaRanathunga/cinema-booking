@@ -1,0 +1,5 @@
+# Sankhaja reviews any change to Docker or pipeline files
+/.github/             @SankhajaRanathunga
+docker-compose*.yml   @SankhajaRanathunga
+**/Dockerfile         @SankhajaRanathunga
+/gateway/             @SankhajaRanathunga
