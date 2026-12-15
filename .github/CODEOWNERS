@@ -1,4 +1,7 @@
-# Sankhaja reviews any change to Docker or pipeline files
+# Sankhaja reviews every pull request
+*                     @SankhajaRanathunga
+
+# Docker and pipeline files (also covered by the line above)
 /.github/             @SankhajaRanathunga
 docker-compose*.yml   @SankhajaRanathunga
 **/Dockerfile         @SankhajaRanathunga
