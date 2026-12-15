@@ -6,3 +6,4 @@ Each member adds their own line through a pull request (Phase 0 access test).
 |J J Liyanaarachchi|jeewva|frontend|
 |D A S K Thejali|sayumi-kithma|frontend|
 | E M S Kavindya | kavindya23 | Backend 1 |
+| Gayathma Wickramarachchi | gayathma2004-afk | Tester and documenter |
